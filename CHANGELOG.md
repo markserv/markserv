@@ -3,6 +3,12 @@
 - Markserv uses [Semantic Versioning](http://semver.org/)
 - Markserv [Keeps a ChangeLog](https://keepachangelog.com/en/1.0.0/)
 
+## [Unreleased]
+
+### Security
+
+- Removed the `snyk` production dependency: nothing in `lib/` uses it, yet every install downloaded the ~12 MB Snyk CLI and ran its `postinstall` binary bootstrap (pnpm 10+ blocks that script by default and prompts for approval). The `.snyk` policy file stays for the Snyk GitHub integration
+
 ## [1.21.1] - 2026-10-12
 
 ### Added
