@@ -3,6 +3,12 @@
 - Markserv uses [Semantic Versioning](http://semver.org/)
 - Markserv [Keeps a ChangeLog](https://keepachangelog.com/en/1.0.0/)
 
+## [Unreleased]
+
+### Fixed
+
+- Theme-specific images now follow the markserv theme instead of the OS color scheme: GitHub's `<picture><source media="(prefers-color-scheme: dark)">` pattern and the `#gh-dark-mode-only` / `#gh-light-mode-only` image URL fragments. The light theme counts as light; dark, synthwave and solarized count as dark
+
 ## [1.21.1] - 2026-10-12
 
 ### Added
